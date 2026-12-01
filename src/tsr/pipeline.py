@@ -57,7 +57,7 @@ ax.plot((1 + bw["bond"]).cumprod(), color=NAVY, lw=1.8, label="10-year Treasury,
 ax.plot((1 + rule).cumprod(), color=GOLD, lw=1.8, label="10-year for 4 weeks after each selloff, bills otherwise")
 ax.plot((1 + bw["bill"]).cumprod(), color=GREY, lw=1.4, label="3-month bills")
 ax.set_ylabel("Growth of $1"); ax.xaxis.set_major_locator(mdates.YearLocator(4)); ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
-ax.set_title("Buying duration after a Treasury selloff vs holding it, 1993–2026"); ax.legend(frameon=False)
+ax.set_title("Buying duration after a Treasury selloff vs holding it, 1990–2026"); ax.legend(frameon=False)
 for s in ["top", "right"]: ax.spines[s].set_visible(False)
 fig.tight_layout(); fig.savefig("reports/figures/rule_growth.png", dpi=150)
 print(json.dumps({k: M[k] for k in ["data", "verdict"]}, indent=1))
