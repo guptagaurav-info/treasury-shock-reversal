@@ -23,7 +23,7 @@ Pre-registered hypotheses: H1 (yield falls after selloff weeks, t < −2) reject
 | The product | A rates-shock monitor: each week's yield move scaled by its own recent volatility, the record of what followed similar moves, and the base rate a committee should expect |
 | Proof | 36 years of the official par curve; 97 shock weeks since 1993; design fixed in advance; both halves reported |
 | Build vs buy | Days on public Treasury data; most dashboards show the level and change, not the scaled shock and its history |
-| Pricing logic | Illustrative: a $1bn duration-add rule that averaged in after selloffs gave up about 1.1 points a year against simply holding over 1993–2026; avoiding it is worth more than the tool. $20–40k a year per desk |
+| Pricing logic | Illustrative: a $1bn duration-add rule that averaged in after selloffs gave up about 1.1 points a year against simply holding over 1990–2026; avoiding it is worth more than the tool. $20–40k a year per desk |
 | Adoption risk | The finding is a "don't": it prevents a bad habit rather than adding a new trade |
 | KPI | Duration decisions made after shock weeks, compared with the base rate |
 
