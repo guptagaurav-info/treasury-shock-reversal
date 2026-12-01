@@ -1,0 +1,7 @@
+flowchart LR
+  A["US Treasury par yield curve, daily, 1990-2026 (sha256 pinned)"] --> B["Weekly 10-year yield; 10-year bond return from carry and duration; 3-month bills"]
+  B --> C["Shock weeks: yield change beyond 2 sd of the previous 3 years (past only)"]
+  C --> D["Next 4 weeks: yield change after selloffs and rallies vs other weeks"]
+  C --> E["Rule: hold the 10-year 4 weeks after each selloff, bills otherwise"]
+  D --> F["Verdict, split 1990-2007 vs 2008-2026"]
+  E --> F
